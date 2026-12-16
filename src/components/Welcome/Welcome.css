@@ -1,0 +1,52 @@
+.welcome h1 {
+  font-size: 18px;
+  font-weight: 600;
+  line-height: 23px;
+  color: #000000;
+}
+
+.task-progress {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  margin-top: 9px;
+}
+
+.task-progress > span {
+  font-size: 14px;
+  font-weight: 400;
+  color: #afafaf;
+}
+
+.progress-box {
+  display: flex;
+  align-items: center;
+  gap: 13px;
+  width: 151px;
+  height: 25px;
+  padding-left: 8px;
+  background-color: #ffffff;
+  border-radius: 5px;
+  box-shadow:
+    2px 4px 4px rgba(0, 0, 0, 0.25),
+    -1px 0px 4px rgba(0, 0, 0, 0.25);
+}
+
+.progress-track {
+  width: 107px;
+  height: 9px;
+  background-color: #f1f1fd;
+  border-radius: 25px;
+}
+
+.progress-fill {
+  height: 100%;
+  background-color: #ffc400;
+  border-radius: 25px;
+}
+
+.progress-box span {
+  font-family: 'Poppins', sans-serif;
+  font-size: 8px;
+  font-weight: 500;
+}

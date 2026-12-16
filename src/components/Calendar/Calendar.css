@@ -1,0 +1,122 @@
+.calendar {
+  margin-top: 16px;
+}
+
+.calendar-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  max-width: 378px;
+}
+
+.calendar-heading h2 {
+  font-size: 16px;
+  font-weight: 500;
+  line-height: 20px;
+}
+
+.calendar-heading button {
+  background: none;
+  border: none;
+  font-size: 20px;
+  line-height: 20px;
+  cursor: pointer;
+}
+
+.calendar-days {
+  display: flex;
+  gap: 15px;
+  margin-top: 10px;
+  padding-left: 4px;
+}
+
+.day-card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+
+  width: 46px;
+  min-width: 0;
+  height: 151px;
+  padding: 20px 0 16px;
+
+  background-color: #ffffff;
+  border: none;
+  border-radius: 25px;
+
+  font-family: inherit;
+  font-size: 12px;
+  font-weight: 400;
+  color: #000000;
+  cursor: pointer;
+
+  box-shadow:
+    -1px 4px 4px rgba(200, 200, 200, 0.25),
+    1px 1px 4px rgba(209, 205, 205, 0.25);
+
+  transition: background-color 0.2s, color 0.2s;
+}
+
+.day-name {
+  writing-mode: vertical-rl;
+  text-orientation: mixed;
+}
+
+.day-date {
+  line-height: 15px;
+}
+
+.day-card.selected {
+  background-color: #5631fa;
+  color: #ffffff;
+  box-shadow: 0px 30px 20px rgba(86, 49, 251, 0.2);
+}
+
+.day-card:not(.selected):hover {
+  background-color: #f1f1fd;
+}
+.calendar-controls {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.calendar-controls button {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 24px;
+  height: 24px;
+  font-size: 22px;
+  border: none;
+  background: transparent;
+  cursor: pointer;
+  border-radius: 50%;
+}
+
+.calendar-controls button:hover {
+  background-color: #f1f1fd;
+  color: #5631fa;
+}
+.calendar .day-date {
+  display: none;
+}
+
+.calendar .day-card {
+  justify-content: center;
+}
+
+.calendar .calendar-heading {
+  justify-content: space-between;
+}
+.calendar .calendar-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  max-width: 378px;
+}
+
+.calendar .day-card {
+  justify-content: center;
+}

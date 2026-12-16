@@ -1,0 +1,97 @@
+.team {
+  margin-top: 14px;
+}
+
+.team-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding-right: 13px;
+}
+
+.team-heading h2 {
+  font-size: 16px;
+  font-weight: 500;
+  line-height: 20px;
+}
+
+.team-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 22px;
+  margin-top: 27px;
+}
+
+.team-card {
+  min-width: 0;
+  min-height: 145px;
+  background-color: #ffffff;
+  border-radius: 5px;
+  box-shadow: inset 0 0 0 1px #e1e1e1;
+  text-align: center;
+}
+
+.team-image {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 127 / 70;
+}
+
+.team-image img {
+  position: absolute;
+  bottom: 0;
+  display: block;
+  height: auto;
+}
+
+.team-image .mason {
+  width: 107.87%;
+  left: -3.94%;
+}
+
+.team-image .marinda {
+  width: 100%;
+  left: 0;
+}
+
+.team-image .mathew {
+  width: 102.36%;
+  left: -0.79%;
+}
+
+.team-details {
+  margin-top: 23px;
+}
+
+.team-details h3 {
+  font-size: 10px;
+  font-weight: 400;
+  line-height: 13px;
+  color: #000000;
+}
+
+.team-details p {
+  font-size: 8px;
+  font-weight: 400;
+  line-height: 10px;
+  color: #afafaf;
+  margin-top: 2px;
+}
+.team-edit-row {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  padding-bottom: 15px;
+  border-bottom: 1px solid #eeeeee;
+}
+
+.team-edit-row h3 {
+  font-size: 14px;
+  font-weight: 500;
+  color: #5631fa;
+}
+
+.team-details {
+  overflow-wrap: anywhere;
+  padding: 0 4px 8px;
+}

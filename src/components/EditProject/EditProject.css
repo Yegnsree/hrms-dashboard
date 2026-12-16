@@ -1,0 +1,8 @@
+.edit-popup .edit-project-color {
+  width: 60px;
+  height: 40px;
+  padding: 3px;
+  cursor: pointer;
+  background-color: #ffffff;
+  border-radius: 8px;
+}

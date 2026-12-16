@@ -1,0 +1,292 @@
+.dashboard-grid {
+  display: grid;
+  grid-template-columns:
+    minmax(0, 1fr)
+    minmax(0, 1fr)
+    minmax(0, 0.54fr);
+  grid-template-rows: max-content 1fr;
+  column-gap: 20px;
+  row-gap: 0;
+  padding: 4px 0 0 9px;
+  align-items: start;
+}
+
+.dashboard-left {
+  grid-column: 1;
+  grid-row: 1;
+}
+
+.dashboard-middle {
+  grid-column: 2;
+  grid-row: 1;
+}
+
+.dashboard-right {
+  grid-column: 3;
+  grid-row: 1 / 3;
+}
+
+.task-board {
+  grid-column: 1 / 3;
+  grid-row: 2;
+}
+@media (min-width: 1024px) and (max-width: 1279px) {
+  .dashboard-grid {
+    grid-template-columns:
+      minmax(0, 1fr)
+      minmax(0, 1fr)
+      210px;
+    column-gap: 12px;
+    padding: 10px;
+  }
+
+  .dashboard-grid .calendar-days {
+    gap: 7px;
+  }
+
+  .dashboard-grid .summary-grid {
+    column-gap: 10px;
+    padding-left: 5px;
+  }
+
+  .dashboard-grid .team-grid {
+    gap: 10px;
+  }
+
+  .dashboard-grid .profile-card {
+    padding: 20px 10px;
+  }
+
+  .dashboard-grid .task-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 16px;
+  }
+}
+/* Tablet */
+
+@media (min-width: 768px) and (max-width: 1023px) {
+  .dashboard-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 20px;
+    padding: 20px;
+  }
+
+  .dashboard-left {
+    grid-column: 1;
+    grid-row: 1;
+  }
+
+  .dashboard-middle {
+    grid-column: 2;
+    grid-row: 1;
+  }
+
+  .dashboard-grid .task-board {
+    grid-column: 1 / 3;
+    grid-row: 2;
+  }
+
+  .dashboard-right {
+    grid-column: 1 / 3;
+    grid-row: 3;
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 20px;
+  }
+
+  .dashboard-grid .checklist,
+  .dashboard-grid .graph-card {
+    margin-top: 0;
+  }
+
+  .dashboard-grid .calendar-days {
+    gap: 8px;
+  }
+
+  .dashboard-grid .team-grid {
+    gap: 12px;
+  }
+
+  .dashboard-grid .summary-grid {
+    column-gap: 15px;
+    padding-left: 5px;
+  }
+
+  .dashboard-grid .task-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+/* Mobile */
+
+@media (max-width: 767px) {
+  .dashboard-grid {
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+    padding: 16px;
+  }
+
+  .dashboard-left,
+  .dashboard-middle,
+  .dashboard-right,
+  .dashboard-grid .task-board {
+    width: 100%;
+    min-width: 0;
+  }
+
+  .dashboard-left {
+    order: 1;
+  }
+
+  .dashboard-middle {
+    order: 2;
+  }
+
+  .dashboard-grid .task-board {
+    order: 3;
+  }
+
+  .dashboard-right {
+    order: 4;
+  }
+
+  .dashboard-grid .calendar-days {
+    gap: 7px;
+    padding-left: 0;
+  }
+
+  .dashboard-grid .day-card {
+    flex: 1;
+    min-width: 0;
+    height: 135px;
+  }
+
+  .dashboard-grid .summary-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 18px 10px;
+    padding-left: 0;
+  }
+
+  .dashboard-grid .summary-details span {
+    font-size: 12px;
+  }
+
+  .dashboard-grid .profile-card {
+    padding: 20px 12px;
+  }
+
+  .dashboard-grid .profile-header {
+    padding: 10px;
+  }
+
+  .dashboard-grid .personal-info {
+    padding: 12px;
+  }
+
+  .dashboard-grid .info-grid {
+    column-gap: 10px;
+  }
+
+  .dashboard-grid .team {
+    margin-top: 24px;
+  }
+
+  .dashboard-grid .team-grid {
+    gap: 10px;
+  }
+
+  .dashboard-grid .team-card {
+    min-height: 130px;
+  }
+
+  .dashboard-grid .team-details {
+    margin-top: 15px;
+  }
+
+  .dashboard-grid .task-grid {
+    grid-template-columns: 1fr;
+    gap: 20px;
+  }
+
+  .dashboard-grid .onboarding,
+  .dashboard-grid .checklist,
+  .dashboard-grid .graph-card {
+    width: 100%;
+  }
+}
+
+/* Small mobile */
+
+@media (max-width: 375px) {
+  .dashboard-grid {
+    padding: 12px;
+  }
+
+  .dashboard-grid .calendar-days {
+    gap: 5px;
+  }
+
+  .dashboard-grid .summary-item img {
+    width: 34px;
+    height: 34px;
+  }
+
+  .dashboard-grid .summary-details span {
+    font-size: 11px;
+  }
+
+  .dashboard-grid .welcome h1 {
+    font-size: 16px;
+  }
+}
+@media (min-width: 1024px) and (max-width: 1279px)
+and (orientation: portrait) {
+
+  .dashboard-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 28px;
+    padding: 24px;
+  }
+
+  .dashboard-left {
+    grid-column: 1;
+    grid-row: 1;
+  }
+
+  .dashboard-middle {
+    grid-column: 2;
+    grid-row: 1;
+  }
+
+  .dashboard-grid .task-board {
+    grid-column: 1 / 3;
+    grid-row: 2;
+  }
+
+  .dashboard-right {
+    grid-column: 1 / 3;
+    grid-row: 3;
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 24px;
+  }
+
+  .dashboard-grid .checklist,
+  .dashboard-grid .graph-card {
+    margin-top: 0;
+  }
+
+  .dashboard-grid .graph-card {
+    grid-column: 1 / 3;
+  }
+
+  .dashboard-grid .task-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 22px;
+  }
+
+  .dashboard-grid .calendar-days {
+    justify-content: space-between;
+  }
+}

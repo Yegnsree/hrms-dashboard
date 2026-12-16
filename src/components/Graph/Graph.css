@@ -1,0 +1,82 @@
+.graph-card {
+  width: 100%;
+  min-height: 162px;
+  margin-top: 14px;
+  padding: 19px 17px;
+  background-color: #ffffff;
+  border-radius: 10px;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.12);
+}
+
+.graph-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.graph-heading h2 {
+  font-size: 12px;
+  font-weight: 400;
+  line-height: 15px;
+}
+
+.graph-edit {
+  width: 15px;
+  height: 15px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: none;
+  border-radius: 5px;
+  background-color: #ffffff;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.2);
+  cursor: pointer;
+}
+
+.graph-edit img {
+  width: 7px;
+  height: 7px;
+}
+
+.progress-circle {
+  width: 104px;
+  height: 104px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: -2px auto 0;
+}
+
+.circle-center {
+  width: 72px;
+  height: 72px;
+  border-radius: 50%;
+  background-color: #ffffff;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+
+.circle-center span {
+  font-size: 14px;
+  font-weight: 400;
+  line-height: 18px;
+}
+
+.circle-center p {
+  font-size: 8px;
+  color: #afafaf;
+  line-height: 10px;
+}
+
+.graph-editor {
+  margin-top: 12px;
+}
+
+.graph-editor input {
+  width: 100%;
+  accent-color: #5631fa;
+  cursor: pointer;
+}

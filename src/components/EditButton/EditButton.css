@@ -1,0 +1,27 @@
+.edit-button {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 2px;
+  width: 30px;
+  height: 12px;
+  border: 0.7px solid #afafaf;
+  border-radius: 11px;
+  background-color: #ffffff;
+  color: #afafaf;
+  font-family: inherit;
+  font-size: 6px;
+  font-weight: 400;
+  cursor: pointer;
+}
+
+.edit-button img {
+  width: 6px;
+  height: 6px;
+}
+
+.edit-button:hover {
+  background-color: #f1f1fd;
+  border-color: #3a0ffd;
+  color: #3a0ffd;
+}

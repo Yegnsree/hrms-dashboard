@@ -1,0 +1,110 @@
+.edit-overlay {
+  position: fixed;
+  inset: 0;
+  background-color: rgba(0, 0, 0, 0.4);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 16px;
+  z-index: 2000;
+}
+
+.edit-popup {
+  width: 420px;
+  max-width: 100%;
+  max-height: 90dvh;
+  overflow-y: auto;
+  background-color: #ffffff;
+  padding: 25px;
+  border-radius: 16px;
+  box-shadow: 0 10px 35px rgba(0, 0, 0, 0.15);
+}
+
+.edit-popup-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 20px;
+}
+
+.edit-popup-heading h2 {
+  font-size: 20px;
+  font-weight: 600;
+}
+
+.popup-close {
+  background: none;
+  border: none;
+  font-size: 25px;
+  color: #777777;
+  cursor: pointer;
+}
+
+.edit-popup form {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.edit-popup label {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  font-size: 13px;
+  font-weight: 500;
+}
+
+.edit-popup input {
+  width: 100%;
+  padding: 12px;
+  border: 1px solid #e1e1e1;
+  border-radius: 8px;
+  font-family: inherit;
+  font-size: 13px;
+}
+
+.edit-popup input:focus {
+  outline: 2px solid #5631fa;
+  border-color: transparent;
+}
+
+.edit-actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 12px;
+  margin-top: 10px;
+}
+
+.edit-actions button {
+  padding: 11px 18px;
+  border: none;
+  border-radius: 8px;
+  font-family: inherit;
+  font-size: 13px;
+  cursor: pointer;
+}
+
+.cancel-edit {
+  background-color: #f1f1fd;
+  color: #5631fa;
+}
+
+.save-edit {
+  background-color: #5631fa;
+  color: #ffffff;
+}
+
+.save-edit:hover {
+  background-color: #4020d4;
+}
+
+@media (max-width: 480px) {
+  .edit-popup {
+    padding: 18px;
+  }
+
+  .edit-actions button {
+    flex: 1;
+    padding: 12px 8px;
+  }
+}

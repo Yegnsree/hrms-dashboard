@@ -1,0 +1,186 @@
+.onboarding {
+  width: 100%;
+  min-height: 243px;
+  padding: 20px;
+  background-color: #ffffff;
+  border-radius: 10px;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.12);
+}
+
+.onboarding-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.onboarding-heading h2 {
+  font-size: 12px;
+  font-weight: 500;
+  line-height: 15px;
+}
+
+.onboarding-heading span {
+  font-size: 8px;
+  font-weight: 500;
+  color: #afafaf;
+}
+
+.employee-tabs {
+  display: flex;
+  margin-top: 14px;
+}
+
+.employee-tabs button {
+  flex: 1;
+  height: 30px;
+  border: none;
+  background-color: #efebff;
+  color: #afafaf;
+  font-family: 'Poppins', sans-serif;
+  font-size: 8px;
+  cursor: pointer;
+}
+
+.employee-tabs button.active {
+  background-color: #ffffff;
+  color: #000000;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.15);
+}
+
+.onboarding-dates {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  margin-top: 13px;
+  padding: 2px 6px;
+  min-height: 30px;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.12);
+}
+
+.onboarding-dates label {
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+  min-width: 0;
+  gap: 2px;
+  font-size: 8px;
+  font-weight: 500;
+  color: #afafaf;
+}
+
+.onboarding-dates input {
+  width: 100%;
+  min-width: 0;
+  border: none;
+  background: transparent;
+  font-family: inherit;
+  font-size: 9px;
+  font-weight: 500;
+  color: #000000;
+  cursor: pointer;
+}
+
+.calendar-icon-btn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: none;
+  border: none;
+  cursor: pointer;
+}
+
+.calendar-icon-btn img {
+  width: 15px;
+  height: 15px;
+}
+
+.onboarding-required {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 25px;
+  font-size: 10px;
+}
+
+.toggle {
+  position: relative;
+  width: 20px;
+  height: 13px;
+  border: none;
+  border-radius: 20px;
+  background-color: #e1e1e1;
+  cursor: pointer;
+  transition: background-color 0.3s;
+}
+
+.toggle span {
+  position: absolute;
+  width: 9px;
+  height: 9px;
+  background-color: #ffffff;
+  border-radius: 50%;
+  top: 2px;
+  left: 2px;
+  transition: transform 0.3s;
+}
+
+.toggle.on {
+  background-color: #5b0cfa;
+}
+
+.toggle.on span {
+  transform: translateX(7px);
+}
+
+.onboarding-status {
+  margin-top: 22px;
+}
+
+.onboarding-status p {
+  font-size: 7px;
+  line-height: 9px;
+}
+
+.onboarding-progress {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  margin-top: 5px;
+  height: 25px;
+  padding: 0 10px;
+  border-radius: 5px;
+  background-color: #ffffff;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.15);
+}
+
+.onboarding-track {
+  flex: 1;
+  height: 9px;
+  background-color: #f1f1fd;
+  border-radius: 25px;
+}
+
+.onboarding-fill {
+  height: 100%;
+  background-color: #ffc400;
+  border-radius: 25px;
+}
+
+.onboarding-progress span {
+  font-family: 'Poppins', sans-serif;
+  font-size: 8px;
+  font-weight: 500;
+}
+.onboarding-dates input::-webkit-calendar-picker-indicator {
+  opacity: 0;
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  cursor: pointer;
+}
+
+.onboarding-dates input {
+  position: relative;
+}
